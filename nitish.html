@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Nitish Academy, a premier educational institution fostering academic excellence, holistic growth, and global citizenship. Explore admissions for 2026-27.">
+  <title>Nitish Academy | Inspiring Excellence, Shaping Futures</title>
+  
+  <!-- Preconnect Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- JS Link -->
+  <script defer src="app.js"></script>
+</head>
+<body class="light-mode">
+  
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="container header-container">
+      <a href="#" class="logo" id="headerLogo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Nitish Academy</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#why-us" class="nav-link">Why Choose Us</a>
+        <a href="#academics" class="nav-link">Academics</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#admissions" class="nav-link">Admissions</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        
+        <a href="#admissions" class="btn btn-primary nav-cta">Apply Now</a>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home" style="background-image: linear-gradient(rgba(10, 25, 47, 0.75), rgba(10, 25, 47, 0.85)), url('assets/hero_campus.png');">
+    <div class="container hero-container">
+      <div class="hero-content scroll-reveal">
+        <span class="hero-badge">Admissions Open 2026 - 27</span>
+        <h1 class="hero-title">Empowering Minds,<br><span class="gradient-text">Shaping Futures</span></h1>
+        <p class="hero-subtitle">Nitish Academy offers an inspiring environment where modern scientific instruction matches global learning standards. We prepare global leaders who excel in academics, creativity, and integrity.</p>
+        <div class="hero-buttons">
+          <a href="#admissions" class="btn btn-primary btn-large">Begin Enrollment</a>
+          <a href="#about" class="btn btn-outline btn-large">Meet Our Founder</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Stats Banner -->
+    <div class="stats-banner">
+      <div class="container stats-grid">
+        <div class="stat-card" id="statCard1">
+          <h3 class="stat-num" data-target="1500">0</h3>
+          <p class="stat-label">Enrolled Students</p>
+        </div>
+        <div class="stat-card" id="statCard2">
+          <h3 class="stat-num" data-target="75">0</h3>
+          <p class="stat-label">Expert Educators</p>
+        </div>
+        <div class="stat-card" id="statCard3">
+          <h3 class="stat-num" data-target="98">0</h3>
+          <p class="stat-label">College Acceptance %</p>
+        </div>
+        <div class="stat-card" id="statCard4">
+          <h3 class="stat-num" data-target="30">0</h3>
+          <p class="stat-label">Sports & Arts Clubs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder's Message -->
+  <section class="founder-section section-padding" id="about">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="subtitle">Leadership Voice</span>
+        <h2 class="section-title">Message from our Founder</h2>
+        <div class="header-divider"></div>
+      </div>
+      
+      <div class="founder-grid">
+        <div class="founder-image-wrapper scroll-reveal-left">
+          <img src="assets/founder_nitish.png" alt="Nitish, Founder of Nitish Academy" class="founder-image">
+          <div class="founder-badge">
+            <span class="founder-name">Nitish</span>
+            <span class="founder-title">Founder & President</span>
+          </div>
+        </div>
+        
+        <div class="founder-content scroll-reveal-right">
+          <svg class="quote-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 21H8L11 15V8H4V15H7.5L4.5 21H3ZM13 21H18L21 15V8H14V15H17.5L14.5 21H13Z" fill="currentColor"/>
+          </svg>
+          <blockquote class="founder-quote">
+            "Education is not the learning of facts, but the training of the mind to think critically, innovate fearlessly, and live compassionately."
+          </blockquote>
+          <p class="founder-text">
+            Welcome to Nitish Academy. When we founded this school, our goal was clear: to move beyond traditional rote learning and establish a learning center that equips students with real-world problem-solving abilities, high emotional intelligence, and technological excellence.
+          </p>
+          <p class="founder-text">
+            We provide a globally aligned curriculum, state-of-the-art laboratory spaces, and sports facilities that encourage healthy competition. We invite you to join our vibrant academic community and experience a transformative educational journey.
+          </p>
+          <div class="founder-signature">
+            <p class="signature-name">Nitish</p>
+            <p class="signature-role">Founder, Nitish Academy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us-section section-padding bg-alt" id="why-us">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="subtitle">The Academy Advantage</span>
+        <h2 class="section-title">Why Nitish Academy Stands Out</h2>
+        <div class="header-divider"></div>
+      </div>
+      
+      <div class="why-grid">
+        <div class="why-card scroll-reveal-up" id="whyCard1">
+          <div class="why-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">STEM & Innovation Labs</h3>
+          <p class="why-card-text">Equipped with custom robotics, advanced computing units, and state-of-the-art physics, chemistry, and biology setups.</p>
+        </div>
+
+        <div class="why-card scroll-reveal-up" id="whyCard2">
+          <div class="why-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">Holistic Sports Academy</h3>
+          <p class="why-card-text">Professional coaching in football, basketball, track & field, swimming, and mental disciplines like chess and yoga.</p>
+        </div>
+
+        <div class="why-card scroll-reveal-up" id="whyCard3">
+          <div class="why-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">Global Academic Curriculum</h3>
+          <p class="why-card-text">Merging the rigorous concepts of world standards with interactive project-based learning methods.</p>
+        </div>
+
+        <div class="why-card scroll-reveal-up" id="whyCard4">
+          <div class="why-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">Individualized Attention</h3>
+          <p class="why-card-text">Maintaining an optimal 15:1 student-to-teacher ratio ensuring focused mentorship and specialized remedial paths.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section class="academics-section section-padding" id="academics">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="subtitle">Academic Progression</span>
+        <h2 class="section-title">Nurturing Learning Stages</h2>
+        <div class="header-divider"></div>
+      </div>
+      
+      <!-- Academics Tab Navigation -->
+      <div class="tabs-nav scroll-reveal">
+        <button class="tab-btn active" id="tabBtnPrimary" data-tab="tab-primary">Primary Education (Grades 1-5)</button>
+        <button class="tab-btn" id="tabBtnMiddle" data-tab="tab-middle">Middle School (Grades 6-8)</button>
+        <button class="tab-btn" id="tabBtnHigh" data-tab="tab-high">High School (Grades 9-12)</button>
+      </div>
+      
+      <!-- Tab Content Area -->
+      <div class="tab-container scroll-reveal-up">
+        
+        <!-- Primary Tab -->
+        <div class="tab-content active" id="tab-primary">
+          <div class="tab-grid">
+            <div class="tab-text-content">
+              <h3>Fostering Curiosity & Basic Skills</h3>
+              <p>In our primary program, we emphasize reading proficiency, arithmetic exploration, and physical awareness. Learning is structured around inquiry, encouraging kids to ask questions, explore nature, and collaborate.</p>
+              <ul class="curriculum-list">
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Integrated Languages:</strong> Bilingual reading paths and confidence building.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Conceptual Math:</strong> Engaging visual puzzles, blocks, and interactive math games.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Environmental Science:</strong> Direct nature study, gardening, and recycling tasks.
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Download Syllabus PDF</a>
+            </div>
+            <div class="tab-visual-content">
+              <div class="tab-img-decoration decoration-blue"></div>
+              <div class="tab-image-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>Interactive Learning Visual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Middle Tab -->
+        <div class="tab-content" id="tab-middle">
+          <div class="tab-grid">
+            <div class="tab-text-content">
+              <h3>Analytical Thinking & Structured Knowledge</h3>
+              <p>Middle school bridges childhood exploration and specialized studies. Students dive deeper into specific sciences, literary critique, spatial mathematics, and standard software coding protocols.</p>
+              <ul class="curriculum-list">
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Lab Science Trials:</strong> Hands-on biology, basic chemistry, and simple circuit assembly.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Pre-Algebra & Geometry:</strong> Abstract modeling, spatial logic, and proof construction.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Creative Coding:</strong> Scratch, basic HTML/CSS, and Lego Mindstorms algorithm paths.
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Download Syllabus PDF</a>
+            </div>
+            <div class="tab-visual-content">
+              <div class="tab-img-decoration decoration-gold"></div>
+              <div class="tab-image-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+                <span>Practical Lab Trials Visual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- High Tab -->
+        <div class="tab-content" id="tab-high">
+          <div class="tab-grid">
+            <div class="tab-text-content">
+              <h3>Career Readiness & Board Excellence</h3>
+              <p>High school provides focused preparation for university placement exams and life beyond. Students can tailor their courses across Advanced Science, Commerce, and Humanities options with direct career counseling.</p>
+              <ul class="curriculum-list">
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Advanced Tracks:</strong> Calculus, Calculus Physics, Chemistry, Accountancy, and World History.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>College Prep:</strong> Intensive SAT/ACT workshops, letter writing training, and university campus visits.
+                </li>
+                <li>
+                  <span class="bullet-tick"></span>
+                  <strong>Capstone Projects:</strong> Research dissertations and design portfolios.
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Download Syllabus PDF</a>
+            </div>
+            <div class="tab-visual-content">
+              <div class="tab-img-decoration decoration-green"></div>
+              <div class="tab-image-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+                <span>University Guidance Visual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section section-padding bg-alt" id="gallery">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="subtitle">Life at Nitish Academy</span>
+        <h2 class="section-title">Our Campus Chronicles</h2>
+        <div class="header-divider"></div>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item scroll-reveal-up" data-title="STEM Exhibition" data-desc="Students presenting dynamic clean energy models.">
+          <div class="gallery-placeholder style-stem">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+              <path d="M2 17L12 22L22 17"/>
+              <path d="M2 12L12 17L22 12"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">STEM Exhibition</h4>
+              <p class="gallery-card-tag">Science & Tech</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item scroll-reveal-up" data-title="Annual Football Finals" data-desc="Our team securing the Inter-State High School Cup.">
+          <div class="gallery-placeholder style-sports">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M6 12c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6-6-2.7-6-6Z"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">Annual Sports Cup</h4>
+              <p class="gallery-card-tag">Athletics</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item scroll-reveal-up" data-title="Modern Robotics Lab" data-desc="Weekly coding and prototype assemblies.">
+          <div class="gallery-placeholder style-robotics">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="11" width="18" height="10" rx="2"/>
+              <circle cx="12" cy="5" r="2"/>
+              <path d="M12 7v4M8 15h.01M16 15h.01"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">Robotics Lab</h4>
+              <p class="gallery-card-tag">Innovation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item scroll-reveal-up" data-title="Fine Arts Studio" data-desc="Painting, sculpting, and art theory workshops.">
+          <div class="gallery-placeholder style-arts">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 14.7255 3.09032 17.1962 4.85857 19"/>
+              <circle cx="8" cy="9" r="2"/>
+              <circle cx="16" cy="9" r="2"/>
+              <circle cx="12" cy="14" r="2"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">Arts Studio</h4>
+              <p class="gallery-card-tag">Creativity</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item scroll-reveal-up" data-title="Well-Stocked Library" data-desc="Over 15,000 physical volumes and e-subscriptions.">
+          <div class="gallery-placeholder style-library">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">Digital Library</h4>
+              <p class="gallery-card-tag">Academics</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item scroll-reveal-up" data-title="Annual Music Recital" data-desc="Highlighting student piano and choir ensembles.">
+          <div class="gallery-placeholder style-music">
+            <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h4 class="gallery-card-title">Music Hall</h4>
+              <p class="gallery-card-tag">Performing Arts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="galleryLightbox">
+    <button class="lightbox-close" id="lightboxCloseBtn" aria-label="Close Lightbox">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img-placeholder" id="lightboxVisual">
+        <!-- SVG/Dynamic content goes here -->
+      </div>
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle">Exhibition Detail</h3>
+        <p id="lightboxDesc">Detailed narrative representation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials Section -->
+  <section class="testimonial-section section-padding">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="subtitle">Parent & Student Voices</span>
+        <h2 class="section-title">Academy Success Stories</h2>
+        <div class="header-divider"></div>
+      </div>
+      
+      <!-- Slider Core -->
+      <div class="slider-wrapper scroll-reveal-up">
+        <div class="slider-container" id="sliderContainer">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-content-card">
+              <div class="rating-stars">★★★★★</div>
+              <p class="testimonial-text">"Sending our daughter to Nitish Academy has been an incredible decision. The focus on coding, robotic labs, and presentation work built her confidence tremendously. The teachers are dedicated mentors."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar-text">RM</div>
+                <div>
+                  <h4 class="author-name">Dr. Rajesh Mehta</h4>
+                  <p class="author-role">Parent of Grade 9 Scholar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-content-card">
+              <div class="rating-stars">★★★★★</div>
+              <p class="testimonial-text">"The athletic program here is outstanding. The school balanced my intensive state football matches with makeup tutorial files and customized academic plans perfectly."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar-text">AS</div>
+                <div>
+                  <h4 class="author-name">Aditya Sharma</h4>
+                  <p class="author-role">Alumnus, Class of 2025</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-content-card">
+              <div class="rating-stars">★★★★★</div>
+              <p class="testimonial-text">"What stands out about Nitish Academy is its focus on creative research. The final year Capstone project taught me how to write structured papers, which has made college writing feel very manageable."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar-text">KL</div>
+                <div>
+                  <h4 class="author-name">Kavita Lokhande</h4>
+                  <p class="author-role">Parent of Grade 12 Scholar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+        <!-- Slider Navigation Controls -->
+        <div class="slider-controls">
+          <button class="slider-nav-btn prev-btn" id="sliderPrevBtn" aria-label="Previous Testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"/>
+              <polyline points="12 19 5 12 12 5"/>
+            </svg>
+          </button>
+          
+          <div class="slider-dots" id="sliderDotsContainer">
+            <span class="slider-dot active" data-index="0"></span>
+            <span class="slider-dot" data-index="1"></span>
+            <span class="slider-dot" data-index="2"></span>
+          </div>
+          
+          <button class="slider-nav-btn next-btn" id="sliderNextBtn" aria-label="Next Testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions & FAQ Section -->
+  <section class="faq-admissions-section section-padding bg-alt" id="admissions">
+    <div class="container faq-admissions-grid">
+      
+      <!-- FAQ Column -->
+      <div class="faq-column scroll-reveal-left">
+        <span class="subtitle font-gold">Clarifications</span>
+        <h2 class="section-title text-left">Frequently Asked Questions</h2>
+        <div class="header-divider text-left-divider"></div>
+        
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <button class="accordion-header" id="faqHeader1">
+              <span>What is the enrollment procedure for 2026-27?</span>
+              <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="accordion-body">
+              <p>Parents submit the query form on the right. Once received, our admissions counselor reaches out within 24 hours to schedule a campus walkthrough and assessment interview.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" id="faqHeader2">
+              <span>What is the teacher-to-student ratio?</span>
+              <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="accordion-body">
+              <p>We maintain an average of 15:1 across subjects. This ensures every student receives individualized attention and direct support.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" id="faqHeader3">
+              <span>Does Nitish Academy offer transport facilities?</span>
+              <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="accordion-body">
+              <p>Yes. We operate a fleet of modern, air-conditioned buses equipped with real-time GPS tracking systems and female attendants for all routes across the city.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" id="faqHeader4">
+              <span>Which educational boards are followed?</span>
+              <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="accordion-body">
+              <p>We follow a comprehensive global curriculum designed to blend standard board requirements with creative, project-based learning methods.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Admissions Query Form Column -->
+      <div class="admissions-form-column scroll-reveal-right" id="contact">
+        <div class="glass-form-card">
+          <h3 class="form-title">Admissions Enquiry Form</h3>
+          <p class="form-subtitle">Submit details below and our counsellor will connect with you shortly.</p>
+          
+          <form class="enquiry-form" id="enquiryForm">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="parentName">Parent / Guardian Name *</label>
+                <input type="text" id="parentName" name="parentName" required placeholder="e.g., Rajesh Sharma">
+              </div>
+              <div class="form-group">
+                <label for="studentName">Student Name *</label>
+                <input type="text" id="studentName" name="studentName" required placeholder="e.g., Aryan Sharma">
+              </div>
+            </div>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="studentGrade">Admission Grade *</label>
+                <select id="studentGrade" name="studentGrade" required>
+                  <option value="" disabled selected>Choose target class...</option>
+                  <option value="Primary (Grade 1-5)">Primary (Grade 1-5)</option>
+                  <option value="Middle School (Grade 6-8)">Middle School (Grade 6-8)</option>
+                  <option value="High School (Grade 9-12)">High School (Grade 9-12)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactNumber">Mobile Number *</label>
+                <input type="tel" id="contactNumber" name="contactNumber" required placeholder="e.g., +91 98765 43210">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="parentEmail">Email Address *</label>
+              <input type="email" id="parentEmail" name="parentEmail" required placeholder="e.g., parent@domain.com">
+            </div>
+            
+            <div class="form-group">
+              <label for="enquiryMessage">Brief Message / Academic Background</label>
+              <textarea id="enquiryMessage" name="enquiryMessage" rows="3" placeholder="Tell us about your child's interests or previous studies..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">Submit Enquiry</button>
+            <div class="form-status-msg" id="formStatusMsg"></div>
+          </form>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Nitish Academy</span>
+        </a>
+        <p class="footer-desc">Enabling excellence through smart education and high ethical integrity under the visionary guidance of founder Nitish.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Founder</a></li>
+          <li><a href="#why-us">The Academy Advantage</a></li>
+          <li><a href="#academics">Academic Progression</a></li>
+          <li><a href="#gallery">Campus Chronicles</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4 class="footer-title">Academic Programs</h4>
+        <ul>
+          <li><a href="#academics">Primary (Grades 1-5)</a></li>
+          <li><a href="#academics">Middle School (Grades 6-8)</a></li>
+          <li><a href="#academics">High School (Grades 9-12)</a></li>
+          <li><a href="#admissions">Admissions Checklist</a></li>
+          <li><a href="#admissions">Frequently Asked Questions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="footer-title">Contact Office</h4>
+        <p class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Nitish Academy Campus, Knowledge Boulevard, Sector 15, New Delhi - 110001</span>
+        </p>
+        <p class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 11 4321 0987, +91 99999 88888</span>
+        </p>
+        <p class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>admissions@nitishacademy.edu.in</span>
+        </p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 Nitish Academy. All rights reserved. Vision and Leadership by Nitish.</p>
+        <p><a href="#">Privacy Policy</a> &bull; <a href="#">Terms of Use</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

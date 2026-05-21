@@ -5,7 +5,7 @@
 /* Design Tokens & CSS Variables */
 :root {
   /* Light Mode Palette */
-  --bg-primary: #ffffff;
+  --bg-primary: #ec2121;
   --bg-secondary: #f8fafc;
   --bg-card: rgba(255, 255, 255, 0.75);
   --border-color: rgba(226, 232, 240, 0.8);
